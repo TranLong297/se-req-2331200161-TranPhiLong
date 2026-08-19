@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:09:00Z",
+  "savedAt": "2026-08-19T15:10:00Z",
   "groups": [
     {
       "id": "project-a-blockers",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Staff Advisor"
+    },
+    {
+      "id": "project-a-nfr-epic-1",
+      "title": "NFR Epic 1: Security and privacy: a student must be able to access only their own ",
+      "description": "Security and privacy: a student must be able to access only their own schedule/roadmap data; protected advising actions must be restricted to authorized staff.",
+      "groupId": "project-a-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-a-nfr-epic-2",
+      "title": "NFR Epic 2: Auditability: every advisor prerequisite override must be recorded so ",
+      "description": "Auditability: every advisor prerequisite override must be recorded so the university can review who performed the override and what requirement was bypassed.",
+      "groupId": "project-a-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-a-nfr-epic-3",
+      "title": "NFR Epic 3: Usability: the roadmap should provide a clear drag-and-drop calendar e",
+      "description": "Usability: the roadmap should provide a clear drag-and-drop calendar experience with immediate, understandable feedback for prerequisite, time, and availability issues.",
+      "groupId": "project-a-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
