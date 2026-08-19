@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-08-19T15:11:00Z",
+  "groups": [
+    {
+      "id": "project-b-blockers",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "project-b-standard-work",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "project-b-minors",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The barcode-scanning request is too vague to implement because it does not specify what the scan must populate or what happens when a barcode cannot be recognized. A buildable requirement should define which listing fields are filled from a successful scan and provide a manual-entry fallback when scanning fails.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
