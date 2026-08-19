@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:14:00Z",
+  "savedAt": "2026-08-19T15:15:00Z",
   "groups": [
     {
       "id": "project-b-blockers",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "project-b-us001",
+      "title": "US001: As a Student, I want .edu signup so that access stays university-only.",
+      "description": "As a Student, I want to register with a valid .edu email, so that the marketplace remains exclusive to university users.\nAC1: A valid .edu address can create an account.\nAC2: A non-.edu address is rejected.\nAC3: Rejection explains the university-email requirement.",
+      "groupId": "project-b-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "The barcode-scanning request is too vague to implement because it does not specify what the scan must populate or what happens when a barcode cannot be recognized. A buildable requirement should define which listing fields are filled from a successful scan and provide a manual-entry fallback when scanning fails.",
     "ambiguity2": "The request to force users to select a Safe Exchange Zone 'before they can chat' is ambiguous. It does not define whether the zone is selected once per listing/conversation, whether both users must agree, or what the system should do if no zone is selected. These conditions must be defined before the chat flow can be implemented and tested.",
