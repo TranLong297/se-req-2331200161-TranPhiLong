@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:19:00Z",
+  "savedAt": "2026-08-19T15:20:00Z",
   "groups": [
     {
       "id": "project-b-blockers",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Campus Police Staff"
+    },
+    {
+      "id": "project-b-nfr-epic-1",
+      "title": "NFR Epic 1: Security and access control: account creation must be restricted to us",
+      "description": "Security and access control: account creation must be restricted to users with a valid .edu email address so the marketplace remains university-only.",
+      "groupId": "project-b-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-b-nfr-epic-2",
+      "title": "NFR Epic 2: Safety: physical meetup flows must use approved Safe Exchange Zones an",
+      "description": "Safety: physical meetup flows must use approved Safe Exchange Zones and must not allow a new buyer-seller chat to proceed without a selected zone.",
+      "groupId": "project-b-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-b-nfr-epic-3",
+      "title": "NFR Epic 3: Compliance and financial isolation: the university marketplace must no",
+      "description": "Compliance and financial isolation: the university marketplace must not process, hold, or transfer buyer/seller payments inside the application.",
+      "groupId": "project-b-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
