@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:24:00Z",
+  "savedAt": "2026-08-19T15:25:00Z",
   "groups": [
     {
       "id": "project-c-blockers",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "project-c-us001",
+      "title": "US001: As a Student, I want mobile ordering so that I can avoid the cafeteria queue.",
+      "description": "As a Student, I want to place a cafeteria order from my phone, so that I can avoid waiting in the lunch line.\nAC1: The student can select available menu items.\nAC2: The order can be submitted from the mobile interface.\nAC3: A submitted order appears in the kitchen workflow.",
+      "groupId": "project-c-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "The Chef's request to mark an item 'Sold Out instantly' is too vague because 'instantly' has no measurable definition and the notes do not say how quickly the student menu must reflect the change. The requirement should define the expected sold-out update behavior so testers can verify that unavailable items stop being orderable.",
     "ambiguity2": "The offline requirement specifies at least 10 minutes without crashing, but it is still ambiguous about which kitchen-display functions must remain available during the outage and how data conflicts are handled after reconnection. The required offline actions and resynchronization behavior need to be stated explicitly.",
