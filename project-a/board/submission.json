@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:07:00Z",
+  "savedAt": "2026-08-19T15:08:00Z",
   "groups": [
     {
       "id": "project-a-blockers",
@@ -46,6 +46,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": "Student"
+    },
+    {
+      "id": "project-a-us004",
+      "title": "US004: As a Student, I want drag-and-drop scheduling so that I can see if classes fit.",
+      "description": "As a Student, I want to drag and drop classes into a calendar, so that I can see whether they fit my schedule.\nAC1: A course can be moved to a calendar slot.\nAC2: The roadmap shows the selected class time.\nAC3: Moving a course updates the displayed plan.",
+      "groupId": "project-a-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": "Student"
     }
   ],
