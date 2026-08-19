@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:28:00Z",
+  "savedAt": "2026-08-19T15:29:00Z",
   "groups": [
     {
       "id": "project-c-blockers",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Cafeteria Staff"
+    },
+    {
+      "id": "project-c-us005",
+      "title": "US005: As Staff, I want an offline order display so that kitchen work can continue.",
+      "description": "As Kitchen Staff, I want the kitchen display to keep working during a short internet outage, so that kitchen work can continue.\nAC1: The display does not crash for at least 10 minutes offline.\nAC2: Already received orders remain visible.\nAC3: The display synchronizes when the connection returns.",
+      "groupId": "project-c-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Kitchen Staff"
     }
   ],
   "analysis": {
