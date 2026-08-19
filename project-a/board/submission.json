@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:08:00Z",
+  "savedAt": "2026-08-19T15:09:00Z",
   "groups": [
     {
       "id": "project-a-blockers",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student"
+    },
+    {
+      "id": "project-a-us005",
+      "title": "US005: As Staff, I want prerequisite overrides so that I can honor special permission.",
+      "description": "As a Staff Advisor, I want to override a prerequisite for an authorized student, so that special permission can be honored.\nAC1: Only authorized staff can override.\nAC2: The override permits the planned course.\nAC3: Every override is written to the audit log.",
+      "groupId": "project-a-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Staff Advisor"
     }
   ],
   "analysis": {
