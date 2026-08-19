@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:29:00Z",
+  "savedAt": "2026-08-19T15:30:00Z",
   "groups": [
     {
       "id": "project-c-blockers",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Kitchen Staff"
+    },
+    {
+      "id": "project-c-nfr-epic-1",
+      "title": "NFR Epic 1: Reliability and offline resilience: the kitchen display must continue ",
+      "description": "Reliability and offline resilience: the kitchen display must continue operating without crashing for at least 10 minutes during an internet outage and synchronize when connectivity returns.",
+      "groupId": "project-c-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-c-nfr-epic-2",
+      "title": "NFR Epic 2: Safety and usability: allergen filtering must clearly remove menu item",
+      "description": "Safety and usability: allergen filtering must clearly remove menu items containing a student's selected allergen from the visible menu.",
+      "groupId": "project-c-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "project-c-nfr-epic-3",
+      "title": "NFR Epic 3: Responsiveness and consistency: staff sold-out changes must be reflect",
+      "description": "Responsiveness and consistency: staff sold-out changes must be reflected promptly so students are not allowed to continue ordering an unavailable item.",
+      "groupId": "project-c-standard-work",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
