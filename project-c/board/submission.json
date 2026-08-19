@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-08-19T15:21:00Z",
+  "groups": [
+    {
+      "id": "project-c-blockers",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "project-c-standard-work",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "project-c-minors",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The Chef's request to mark an item 'Sold Out instantly' is too vague because 'instantly' has no measurable definition and the notes do not say how quickly the student menu must reflect the change. The requirement should define the expected sold-out update behavior so testers can verify that unavailable items stop being orderable.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
