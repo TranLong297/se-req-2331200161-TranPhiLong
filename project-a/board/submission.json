@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:04:00Z",
+  "savedAt": "2026-08-19T15:05:00Z",
   "groups": [
     {
       "id": "project-a-blockers",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "project-a-us001",
+      "title": "US001: As a Student, I want prerequisite checks so that I avoid invalid course plans.",
+      "description": "As a Student, I want prerequisite checks when I add a course, so that I avoid invalid course plans.\nAC1: If prerequisites are unmet, the course is not added.\nAC2: The system identifies the prerequisite problem.\nAC3: A valid advisor override allows the course.",
+      "groupId": "project-a-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "The request that the system should 'stop' students from asking prerequisite questions is too vague. It does not define whether the system should block an invalid course selection, show an explanation, hide the course, or allow an advisor exception. The buildable rule should state what happens when prerequisites are not met and how an advisor override changes that result.",
     "ambiguity2": "The request to warn a student about an 8:00 AM class is vague because it does not define the exact trigger or behavior. It is unclear whether only classes starting exactly at 8:00 AM should trigger the warning, whether earlier classes count, and whether the warning is informational or blocks placement in the roadmap.",
