@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-08-19T15:01:00Z",
+  "groups": [
+    {
+      "id": "project-a-blockers",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "project-a-standard-work",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "project-a-minors",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The request that the system should 'stop' students from asking prerequisite questions is too vague. It does not define whether the system should block an invalid course selection, show an explanation, hide the course, or allow an advisor exception. The buildable rule should state what happens when prerequisites are not met and how an advisor override changes that result.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
