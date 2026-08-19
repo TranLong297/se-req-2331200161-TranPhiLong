@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:22:00Z",
+  "savedAt": "2026-08-19T15:23:00Z",
   "groups": [
     {
       "id": "project-c-blockers",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "The Chef's request to mark an item 'Sold Out instantly' is too vague because 'instantly' has no measurable definition and the notes do not say how quickly the student menu must reflect the change. The requirement should define the expected sold-out update behavior so testers can verify that unavailable items stop being orderable.",
     "ambiguity2": "The offline requirement specifies at least 10 minutes without crashing, but it is still ambiguous about which kitchen-display functions must remain available during the outage and how data conflicts are handled after reconnection. The required offline actions and resynchronization behavior need to be stated explicitly.",
-    "conflictSolution": "",
+    "conflictSolution": "The cafeteria wants orders to appear on the kitchen screen as they come in, but the basement connection may be unavailable for at least 10 minutes. Use an offline-resilient kitchen display: keep already received orders available locally while disconnected, preserve local display state, and synchronize with the server once the connection returns. This meets the reliability request while acknowledging that new online orders cannot reach a disconnected display until reconnection.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
