@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:15:00Z",
+  "savedAt": "2026-08-19T15:16:00Z",
   "groups": [
     {
       "id": "project-b-blockers",
@@ -26,6 +26,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": "Student"
+    },
+    {
+      "id": "project-b-us002",
+      "title": "US002: As a Student, I want barcode scan so that I can list items with less typing.",
+      "description": "As a Student, I want to scan an item barcode with my phone camera, so that I can create a listing with less typing.\nAC1: A successful scan fills available item details.\nAC2: The student can review/edit the details.\nAC3: Manual entry remains available if scanning fails.",
+      "groupId": "project-b-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": "Student"
     }
   ],
