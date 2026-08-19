@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:25:00Z",
+  "savedAt": "2026-08-19T15:26:00Z",
   "groups": [
     {
       "id": "project-c-blockers",
@@ -22,6 +22,16 @@
       "id": "project-c-us001",
       "title": "US001: As a Student, I want mobile ordering so that I can avoid the cafeteria queue.",
       "description": "As a Student, I want to place a cafeteria order from my phone, so that I can avoid waiting in the lunch line.\nAC1: The student can select available menu items.\nAC2: The order can be submitted from the mobile interface.\nAC3: A submitted order appears in the kitchen workflow.",
+      "groupId": "project-c-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Student"
+    },
+    {
+      "id": "project-c-us002",
+      "title": "US002: As a Student, I want allergen filters so that unsafe menu items are hidden from me.",
+      "description": "As a Student, I want to filter the menu by an allergen such as peanuts, so that items containing that allergen are hidden.\nAC1: Selecting No Peanuts hides peanut-containing items.\nAC2: Nonmatching items remain visible.\nAC3: Clearing the filter restores the full menu.",
       "groupId": "project-c-standard-work",
       "status": "todo",
       "type": "User Story",
