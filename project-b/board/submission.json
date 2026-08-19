@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:13:00Z",
+  "savedAt": "2026-08-19T15:14:00Z",
   "groups": [
     {
       "id": "project-b-blockers",
@@ -22,8 +22,8 @@
     "ambiguity1": "The barcode-scanning request is too vague to implement because it does not specify what the scan must populate or what happens when a barcode cannot be recognized. A buildable requirement should define which listing fields are filled from a successful scan and provide a manual-entry fallback when scanning fails.",
     "ambiguity2": "The request to force users to select a Safe Exchange Zone 'before they can chat' is ambiguous. It does not define whether the zone is selected once per listing/conversation, whether both users must agree, or what the system should do if no zone is selected. These conditions must be defined before the chat flow can be implemented and tested.",
     "conflictSolution": "The Legal Team prohibits the university app from handling money, while the Student Union wants a 2% transaction fee. For the current system, the marketplace should not process, hold, or deduct payments and therefore should not collect the 2% fee. Buyers and sellers complete payment outside the app as requested by Legal. Any future funding mechanism must be handled separately and approved before it becomes a system requirement.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security and access control: account creation must be restricted to users with a valid .edu email address so the marketplace remains university-only.",
+    "nfr2": "Safety: physical meetup flows must use approved Safe Exchange Zones and must not allow a new buyer-seller chat to proceed without a selected zone.",
+    "nfr3": "Compliance and financial isolation: the university marketplace must not process, hold, or transfer buyer/seller payments inside the application."
   }
 }
