@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:02:00Z",
+  "savedAt": "2026-08-19T15:03:00Z",
   "groups": [
     {
       "id": "project-a-blockers",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "The request that the system should 'stop' students from asking prerequisite questions is too vague. It does not define whether the system should block an invalid course selection, show an explanation, hide the course, or allow an advisor exception. The buildable rule should state what happens when prerequisites are not met and how an advisor override changes that result.",
     "ambiguity2": "The request to warn a student about an 8:00 AM class is vague because it does not define the exact trigger or behavior. It is unclear whether only classes starting exactly at 8:00 AM should trigger the warning, whether earlier classes count, and whether the warning is informational or blocks placement in the roadmap.",
-    "conflictSolution": "",
+    "conflictSolution": "The Registrar wants full classes blocked, while Advising wants students to plan four years ahead when future capacity may be unknown. Separate planning from current-term availability: future roadmap entries may be planned when capacity is not yet published, but when a term has live capacity data the system must check the registrar database and prevent adding a class that is full. This preserves long-term planning without ignoring live capacity.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
