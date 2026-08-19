@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:26:00Z",
+  "savedAt": "2026-08-19T15:27:00Z",
   "groups": [
     {
       "id": "project-c-blockers",
@@ -36,6 +36,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "High",
+      "owner": "Student"
+    },
+    {
+      "id": "project-c-us003",
+      "title": "US003: As a Student, I want an 11:30 alert so that I can see the daily discount.",
+      "description": "As a Student, I want a push notification at 11:30 AM for the daily special, so that I can see the offered discount before lunch.\nAC1: The notification is scheduled for 11:30 AM.\nAC2: It identifies the daily special/discount.\nAC3: The notification is delivered through the app's push channel.",
+      "groupId": "project-c-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": "Student"
     }
   ],
