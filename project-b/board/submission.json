@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:11:00Z",
+  "savedAt": "2026-08-19T15:12:00Z",
   "groups": [
     {
       "id": "project-b-blockers",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "The barcode-scanning request is too vague to implement because it does not specify what the scan must populate or what happens when a barcode cannot be recognized. A buildable requirement should define which listing fields are filled from a successful scan and provide a manual-entry fallback when scanning fails.",
-    "ambiguity2": "",
+    "ambiguity2": "The request to force users to select a Safe Exchange Zone 'before they can chat' is ambiguous. It does not define whether the zone is selected once per listing/conversation, whether both users must agree, or what the system should do if no zone is selected. These conditions must be defined before the chat flow can be implemented and tested.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
