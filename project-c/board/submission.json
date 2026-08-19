@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-08-19T15:27:00Z",
+  "savedAt": "2026-08-19T15:28:00Z",
   "groups": [
     {
       "id": "project-c-blockers",
@@ -47,6 +47,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student"
+    },
+    {
+      "id": "project-c-us004",
+      "title": "US004: As Staff, I want to mark items sold out so that unavailable food cannot be ordered.",
+      "description": "As Cafeteria Staff, I want to mark a menu item Sold Out, so that students cannot continue ordering it.\nAC1: Staff can change an available item to Sold Out.\nAC2: Sold-out items cannot be added to new orders.\nAC3: The student-facing menu reflects the sold-out state.",
+      "groupId": "project-c-standard-work",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Cafeteria Staff"
     }
   ],
   "analysis": {
